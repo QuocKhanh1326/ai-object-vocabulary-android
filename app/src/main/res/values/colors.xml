@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Teal & Ocean Blue colors -->
+    <color name="brand_primary">#0F766E</color>
+    <color name="brand_secondary">#0284C7</color>
+    <color name="text_gray">#6F7E7E</color>
+
+    <!-- Status colors -->
+    <color name="toast_success_bg">#E8F5E9</color>
+    <color name="toast_success_text">#2E7D32</color>
+    <color name="toast_error_bg">#FFEBEE</color>
+    <color name="toast_error_text">#C62828</color>
+    <color name="toast_info_bg">#E0F2FE</color>
+    <color name="toast_info_text">#0369A1</color>
+</resources>

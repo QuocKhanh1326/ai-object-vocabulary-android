@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App theme existing entries might be here -->
+
+    <!-- Circular shape appearance for avatars -->
+    <style name="ShapeAppearanceOverlay.Circle" parent="Theme.MaterialComponents.DayNight">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Rounded corner shape appearance -->
+    <style name="ShapeAppearanceOverlay.RoundedCorner" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">AI Object Vocab</string>
+
+    <!-- Login screen strings -->
+    <string name="login">Đăng nhập</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="register_now"> Đăng ký ngay</string>
+
+    <!-- Generic -->
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+
+    <!-- Main Fragment strings -->
+    <string name="greeting">Xin chào,</string>
+    <string name="greeting_afternoon">Chào buổi chiều,</string>
+    <string name="greeting_evening">Chào buổi tối,</string>
+    <string name="greeting_night">Chào đêm khuya,</string>
+    <string name="user_name">Bạn</string>
+    <string name="search_hint">Tìm từ vựng...</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="vocabulary_count">312</string>
+    <string name="vocabulary_label">Từ vựng</string>
+    <string name="streak_count">45</string>
+    <string name="streak_label">Ngày liên tục</string>
+    <string name="time_spent">2.5h</string>
+    <string name="time_label">Thời gian</string>
+    <string name="learning_methods">Ôn tập</string>
+    <string name="vocabulary_btn">📚 Từ vựng</string>
+    <string name="flashcard_btn">🎴 Flashcard</string>
+    <string name="quiz_btn">❓ Quiz</string>
+    <string name="detection_btn">📷 Nhận diện ngay</string>
+    <string name="categories">Danh mục</string>
+    <string name="see_all">Xem tất cả</string>
+    <string name="recent_learning">Học gần đây</string>
+    <string name="home_emoji">🏠</string>
+    <string name="home_category">Nhà cửa</string>
+    <string name="food_emoji">🍽️</string>
+    <string name="food_category">Đồ ăn</string>
+    <string name="clothes_emoji">👕</string>
+    <string name="clothes_category">Quần áo</string>
+    <string name="transport_emoji">🚗</string>
+    <string name="transport_category">Giao thông</string>
+
+    <!-- Detection Dialog strings -->
+    <string name="detection_title">📷 Nhận diện Đối tượng</string>
+    <string name="detection_message">Chọn cách thức để nhận diện các vật xung quanh và học từ vựng tương ứng</string>
+    <string name="detection_cancel">Hủy</string>
+    <string name="detection_gallery">🖼️ Thư viện</string>
+    <string name="detection_camera">📱 Camera</string>
+    <string name="detection_gallery_toast">Mở Thư viện (chưa triển khai)</string>
+    <string name="detection_camera_toast">Mở Camera (chưa triển khai)</string>
+    <string name="recent_toast">Xem tất cả học gần đây (chưa triển khai)</string>
+    <string name="notification_toast">Thông báo (chưa triển khai)</string>
+    <string name="notifications">Thông báo</string>
+    <string name="user_avatar">User Avatar</string>
+    <string name="profile">Hồ sơ</string>
+
+    <!-- Bottom Navigation strings -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_camera">Nhận diện</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <!-- Flashcard Category strings -->
+    <string name="flashcard_categories">Chọn Chủ Đề Ôn Tập</string>
+    <string name="back">Quay lại</string>
+    <string name="no_categories_found">Không tìm thấy danh mục nào</string>
+
+    <!-- Flashcard Study strings -->
+    <string name="speak">Phát âm</string>
+    <string name="previous">Trước đó</string>
+    <string name="next">Tiếp theo</string>
+    <string name="save_vocabulary">Lưu từ vựng</string>
+    <string name="tap_to_flip">[ chạm để lật thẻ ]</string>
+
+    <!-- Flashcard Session List strings -->
+    <string name="session_list_title">Danh Sách Buổi Ôn</string>
+    <string name="total_words">Tổng số từ</string>
+    <string name="not_started">Chưa học</string>
+    <string name="in_progress">Đang học</string>
+    <string name="completed">Đã hoàn thành</string>
+    <string name="progress_text">% hoàn thành</string>
+    <string name="words_learned">từ đã ôn</string>
+</resources>

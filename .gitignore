@@ -1,0 +1,25 @@
+# IDE & Gradle
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+
+# Build outputs
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase & Signing secrets
+app/google-services.json
+google-services.json
+*.jks
+*.keystore
